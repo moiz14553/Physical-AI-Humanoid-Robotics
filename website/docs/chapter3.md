@@ -1,4 +1,6 @@
-
+---
+sidebar_position: 4
+---
 <!--
 This chapter follows:
 Physical AI & Humanoid Robotics – AI-Native Textbook Constitution v1.0.1
